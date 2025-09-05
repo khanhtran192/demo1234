@@ -1,0 +1,33 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "test123",
+    "buildTool": "maven",
+    "cacheProvider": "no",
+    "clientFramework": "angular",
+    "clientTestFrameworks": [],
+    "clientTheme": "none",
+    "creationTimestamp": 1757070969989,
+    "databaseType": "sql",
+    "devDatabaseType": "mysql",
+    "enableHibernateCache": null,
+    "enableTranslation": true,
+    "entities": [],
+    "feignClient": null,
+    "jhipsterVersion": "8.11.0",
+    "jwtSecretKey": "YmQ4NjEwYjFmMjY3ZjExMGFhYWNlODZkZTdiNmJkZGUyZTZkZjViNzM1M2MyNTE5MWMxNGRiZGZkMGE1MThhYzhiY2E2MzAzNTI0OWJjMjFkYjQxOGYyNjk0NjI2NTIwZTg0YjYxMWExYmZhNGExNGJmNWU4YWFlYmRiOWU2Nzk=",
+    "languages": ["vi"],
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "vi",
+    "packageName": "com.mbbank.biz",
+    "prodDatabaseType": "mysql",
+    "reactive": false,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "syncUserWithIdp": null,
+    "testFrameworks": [],
+    "withAdminUi": true
+  }
+}
